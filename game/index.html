@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timberyard — 2D Physics Sandbox</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="brand">🪵 Timberyard <span>— build it, break it, launch it</span></div>
+  <div id="score">Score 0 · 0/3 missions · 0 parts</div>
+</header>
+<nav id="toolbar" aria-label="Build tools"></nav>
+<div id="controls">
+  <button id="play-btn" aria-pressed="true">⏸ Pause</button>
+  <button id="wind-btn" title="A short gust of wind across the yard">💨 Wind (W)</button>
+  <button id="clear-btn" title="Clear your parts and start over">↺ Clear</button>
+  <button id="sound-btn" title="Toggle sound">🔊 Sound on</button>
+  <span id="hint">Drag between two points to span a beam</span>
+</div>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Timberyard physics sandbox: build bridges, towers and rovers from beams, ropes, wheels, balloons and thrusters"></canvas>
+  <aside id="missions" aria-label="Missions">
+    <h2>Missions</h2>
+    <ul id="mission-list"></ul>
+    <p class="tip">Tip: hold <b>T</b> to fire thrusters · <b>Space</b> pauses · drag with <b>Grab</b> to pull a joint.</p>
+  </aside>
+  <div id="banner-wrap" aria-live="polite">
+    <div id="banner"></div>
+    <div id="banner-sub"></div>
+  </div>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
